@@ -1,0 +1,122 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>モールス信号変換：文章をモールスに変換して音で再生</title>
+<meta name="description" content="無料のモールス信号変換ツール。文章をモールスに、モールスを文章に変換し、好きなWPMとFarnsworth間隔で音として、または点滅する光として再生できます。">
+<meta name="apple-itunes-app" content="app-id=6852920084">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="モールス信号変換：文章をモールスに変換して音で再生"><meta property="og:description" content="無料のモールス信号変換ツール。文章をモールスに、モールスを文章に変換し、好きなWPMとFarnsworth間隔で音として、または点滅する光として再生できます。">
+<meta property="og:url" content="https://scottzhu.com/ditline-site/ja/morse-code-translator.html"><meta property="og:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="モールス信号変換：文章をモールスに変換して音で再生">
+<meta name="twitter:description" content="無料のモールス信号変換ツール。文章をモールスに、モールスを文章に変換し、好きなWPMとFarnsworth間隔で音として、または点滅する光として再生できます。"><meta name="twitter:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/ditline-site/ja/morse-code-translator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/ditline-site/morse-code-translator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/ditline-site/de/morse-code-translator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/ditline-site/es/morse-code-translator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/ditline-site/fr/morse-code-translator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/ditline-site/ja/morse-code-translator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/ditline-site/ko/morse-code-translator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/ditline-site/zh-hans/morse-code-translator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/ditline-site/zh-hant/morse-code-translator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/ditline-site/morse-code-translator.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "モールス信号変換", "url": "https://scottzhu.com/ditline-site/ja/morse-code-translator.html", "description": "無料のモールス信号変換ツール。文章をモールスに、モールスを文章に変換し、好きなWPMとFarnsworth間隔で音として、または点滅する光として再生できます。", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "browserRequirements": "JavaScriptが必要です。音声にはWeb Audio APIを使います。", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "モールス信号で単語の区切りはどう書きますか？", "acceptedAnswer": {"@type": "Answer", "text": "モールス信号の単語の区切りはスラッシュで書き、文字の間には空白を入れます。たとえばHI THEREは .... .. / - .... . .-. . です。3つ以上の空白も単語の区切りとして扱われます。"}}, {"@type": "Question", "name": "文字が疑問符になるのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "文字が疑問符になるのは、2つの空白の間の短点と長点が国際モールス符号表のどの文字とも一致しないときです。たいていは2文字がつながってしまったか、短点か長点が1つ足りません。"}}, {"@type": "Question", "name": "WPMはいくつにすればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "耳で覚えるなら、文字速度は15〜20 WPMのままにして、全体速度（Farnsworth）を下げてください。単語を聞くだけなら12〜20 WPMが聞きやすい速さです。"}}, {"@type": "Question", "name": "ARやSKなどの略符号はどう送りますか？", "acceptedAnswer": {"@type": "Answer", "text": "略符号は <AR>、<SK>、<BT>、<KN>、<SOS> のように山かっこで囲んで入力します。文字の間を空けずに1文字として送信されます。"}}, {"@type": "Question", "name": "このページは入力した文章をどこかに送りますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ、このページは入力した文章をどこにも送りません。変換と音声はブラウザ内で処理されます。入力した内容は送信も保存もされません。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Ditline</a><a href="morse-code-translator.html">変換</a><a href="morse-code-trainer.html">練習</a><a href="morse-code-chart.html">モールス符号表</a><a href="../koch-method.html">Koch法</a><a href="../support">サポート</a></nav>
+<p class="k">無料ツール · ブラウザで動作</p>
+<h1>モールス信号変換</h1>
+<p>文章を入力するとモールス信号に、モールスを貼り付けると文章に変換します。そのまま音で再生したり、点滅させたりできます。</p>
+
+<section class="tool" aria-label="モールス信号変換">
+<label for="text">文章</label>
+<textarea id="text" spellcheck="false" autocapitalize="characters" autocomplete="off">SOS</textarea>
+<div class="row"><button type="button" id="play">再生</button><button type="button" class="sec" id="stop" disabled>停止</button><button type="button" class="sec" id="copy">モールスをコピー</button><button type="button" class="sec" id="swap" title="両方の欄を消去">消去</button></div>
+<label for="morse">モールス信号 <span class="hint">（. と -、文字の間は空白、単語の間は /）</span></label>
+<textarea id="morse" spellcheck="false" autocomplete="off" aria-describedby="mhint"></textarea>
+<p class="hint" id="mhint">どちらの欄を編集しても、もう一方が入力に合わせて更新されます。不明な符号は ? と表示されます。</p>
+
+<label for="wpm">文字速度：<span class="val" id="wpmv">20</span> WPM</label>
+<input type="range" id="wpm" min="5" max="40" step="1" value="20">
+<label for="eff">全体速度（Farnsworth）：<span class="val" id="effv">20</span> WPM</label>
+<input type="range" id="eff" min="5" max="40" step="1" value="20" aria-describedby="effhint">
+<p class="hint" id="effhint">文字速度より低くすると、文字や単語の間隔が長くなります。</p>
+<label for="pitch">音程：<span class="val" id="pitchv">700</span> Hz</label>
+<input type="range" id="pitch" min="400" max="1000" step="10" value="700">
+<label class="check"><input type="checkbox" id="sound" checked> 音</label>
+<label class="check"><input type="checkbox" id="light" checked> 点滅ライト</label>
+<div class="lamp" id="lamp" role="img" aria-label="モールスライト、消灯">ライト</div>
+<div class="row"><button type="button" class="sec" id="full">全画面ライト</button></div>
+<p class="hint">全画面ライトは画面全体を点滅させます。タップするかEscキーで終了します。点滅する光が苦手な方は使わないでください。iPhoneでは音量を上げてください。消音スイッチでWebの音声が消えることがあります。</p>
+<p class="hint" id="dur" aria-live="polite"></p>
+</section>
+
+<h2>変換ツールの使い方</h2>
+<p>上の欄に文章を入力するか貼り付けます。入力に合わせて下にモールス信号が表示されます。短点は <code>.</code>、長点は <code>-</code>、文字の間は空白、単語の間は <code>/</code> です。絵文字やアクセント付き文字など、モールス符号のない文字は飛ばされます。逆方向に変換するには、下の欄にモールスを入力するか貼り付けると上に文章が表示されます。デコーダーは <code>·</code> と <code>−</code> も受け付け、3つ以上の空白は単語の区切りとして扱います。</p>
+<p>「再生」を押すと音が鳴ります。「音」のチェックを外すとライトだけ、「点滅ライト」を外すと音だけになります。全画面ライトは画面全体をランプにするので、信号灯のように部屋の向こうの人に向けられます。</p>
+<h2>数値の意味</h2>
+<p><strong>文字速度</strong>は各文字を送る速さで、1分あたりの語数（WPM）で表します。速度はPARISという単語で測り、これは50単位の長さです。20 WPMでは1単位（短点の長さ）は1200 ÷ 20 = 60 msです。長点は3単位、文字内の間隔は1、文字間は3、単語間は7です。</p>
+<p><strong>全体速度</strong>はFarnsworth間隔を使います。文字自体は文字速度で鳴りますが、文字間と単語間の間隔を伸ばし（ARRLの式）、平均が全体速度になるようにします。多くの人がこの方法で学びます。各文字の本当の音を聞きつつ、文字の間に考える時間が取れるからです。標準のタイミングにするには両方を同じ値にします。</p>
+<p><strong>音程</strong>は音の周波数です。550〜700 Hzを好むオペレーターが多くいます。ランプの下に表示される長さは、現在の設定でメッセージにかかる時間です。</p>
+<p>文字セットは国際モールス符号表（ITU-R M.1677-1）で、A〜Z、0〜9、記号18種類です。<a href="morse-code-chart.html">モールス符号表</a>と同じです。略符号は <code>&lt;AR&gt;</code> や <code>&lt;SK&gt;</code> のように山かっこで囲みます。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>モールス信号で単語の区切りはどう書きますか？</h3>
+<p>モールス信号の単語の区切りはスラッシュで書き、文字の間には空白を入れます。たとえばHI THEREは <code>.... .. / - .... . .-. .</code> です。3つ以上の空白も単語の区切りとして扱われます。</p>
+<h3>文字が疑問符になるのはなぜですか？</h3>
+<p>文字が疑問符になるのは、2つの空白の間の短点と長点が国際モールス符号表のどの文字とも一致しないときです。たいていは2文字がつながってしまったか、短点か長点が1つ足りません。</p>
+<h3>WPMはいくつにすればいいですか？</h3>
+<p>耳で覚えるなら、文字速度は15〜20 WPMのままにして、全体速度（Farnsworth）を下げてください。単語を聞くだけなら12〜20 WPMが聞きやすい速さです。</p>
+<h3>ARやSKなどの略符号はどう送りますか？</h3>
+<p>略符号は &lt;AR&gt;、&lt;SK&gt;、&lt;BT&gt;、&lt;KN&gt;、&lt;SOS&gt; のように山かっこで囲んで入力します。文字の間を空けずに1文字として送信されます。</p>
+<h3>このページは入力した文章をどこかに送りますか？</h3>
+<p>いいえ、このページは入力した文章をどこにも送りません。変換と音声はブラウザ内で処理されます。入力した内容は送信も保存もされません。</p>
+
+<div class="cta"><h2 style="margin-top:0">iPhoneでフル機能を</h2><p><strong>Ditline</strong>はこのページの機能に加えて、ブラウザでは難しいこともできます。マイクで聞いたモールスの解読、画面上の縦振れ電鍵やIambicパドル（モードA/B）での打鍵とその解読、そして全41文字をKoch法のレッスンで学習（レッスンはすべて無料）。音はマナーモードでもBluetoothでも鳴ります。広告なし、アカウント不要。買い切りのDitline Proでフレーズ保存と解読文の共有が加わります。iPhone・iPad対応。</p><p><a class="btn" href="https://apps.apple.com/app/id6852920084?ct=web-ditline-ja">App Store で Ditline を入手</a></p></div>
+<p><a href="morse-code-trainer.html">無料のKoch法モールス練習</a> · <a href="morse-code-chart.html">モールス符号表</a> · <a href="../koch-method.html">Koch法（英語）</a> · <a href="./">← Ditline</a></p>
+<footer>© 2026 Scott Zhu (App Store のデベロッパ名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">その他のアプリ</a><!--langs--><br><span class="langs"><a href="../morse-code-translator.html" hreflang="en" lang="en">English</a> · <a href="../de/morse-code-translator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/morse-code-translator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/morse-code-translator.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/morse-code-translator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/morse-code-translator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/morse-code-translator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../morse.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var text = $('text'), morse = $('morse'), lamp = $('lamp'), player = new Morse.Player();
+  function syncFromText() { morse.value = Morse.encode(text.value); updateDur(); }
+  function syncFromMorse() { text.value = Morse.decode(morse.value); updateDur(); }
+  function opts() {
+    var w = +$('wpm').value, e = +$('eff').value;
+    return { wpm: w, effectiveWPM: e < w ? e : null, pitch: +$('pitch').value, sound: $('sound').checked };
+  }
+  function updateDur() {
+    var o = opts(), tl = Morse.timeline(Morse.elements(text.value), o.wpm, o.effectiveWPM);
+    var s = tl.reduce(function (a, x) { return a + x.seconds; }, 0);
+    $('dur').textContent = tl.length ? 'この設定での長さ: ' + s.toFixed(1) + ' s' : '';
+  }
+  text.addEventListener('input', syncFromText);
+  morse.addEventListener('input', syncFromMorse);
+  [['wpm', 'wpmv'], ['eff', 'effv'], ['pitch', 'pitchv']].forEach(function (p) {
+    $(p[0]).addEventListener('input', function () { $(p[1]).textContent = $(p[0]).value; updateDur(); });
+  });
+  player.onMark = function (on) {
+    if (!$('light').checked) on = false;
+    lamp.classList.toggle('on', on);
+    lamp.setAttribute('aria-label', on ? 'モールスライト、点灯' : 'モールスライト、消灯');
+  };
+  player.onEnd = function () { $('play').disabled = false; $('stop').disabled = true; };
+  $('play').addEventListener('click', function () {
+    var o = opts();
+    if (!o.sound && !$('light').checked) { $('dur').textContent = '再生するには「音」か「点滅ライト」をオンにしてください。'; return; }
+    if (o.sound && !(window.AudioContext || window.webkitAudioContext)) { $('dur').textContent = 'このブラウザはWeb Audioに対応していないため、ライトのみ表示します。'; o.sound = false; }
+    if (!player.play(text.value, o)) { $('dur').textContent = '再生する内容がありません。先に文章を入力してください。'; return; }
+    $('play').disabled = true; $('stop').disabled = false; $('stop').focus();
+  });
+  $('stop').addEventListener('click', function () { player.stop(); $('play').focus(); });
+  $('copy').addEventListener('click', function () {
+    var b = $('copy');
+    function done(ok) { b.textContent = ok ? 'コピーしました' : '選択してコピー'; setTimeout(function () { b.textContent = 'モールスをコピー'; }, 1500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(morse.value).then(function () { done(true); }, function () { morse.select(); done(false); });
+    else { morse.select(); done(document.execCommand && document.execCommand('copy')); }
+  });
+  $('swap').addEventListener('click', function () { player.stop(); text.value = ''; morse.value = ''; updateDur(); text.focus(); });
+  function exitFull() { lamp.classList.remove('full'); lamp.removeAttribute('tabindex'); $('full').focus(); }
+  $('full').addEventListener('click', function () {
+    lamp.classList.add('full'); lamp.setAttribute('tabindex', '0'); lamp.focus();
+    if (!player.playing) $('play').click();
+  });
+  lamp.addEventListener('click', function () { if (lamp.classList.contains('full')) exitFull(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lamp.classList.contains('full')) exitFull(); });
+  var q = new URLSearchParams(location.search).get('text');
+  if (q) text.value = q.slice(0, 500);
+  syncFromText();
+})();
+</script>
+</body></html>

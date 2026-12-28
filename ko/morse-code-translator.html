@@ -1,0 +1,122 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모스 부호 번역기: 문장을 모스 부호로, 소리로 재생</title>
+<meta name="description" content="무료 모스 부호 번역기. 문장을 모스 부호로, 모스 부호를 문장으로 바꾸고, 원하는 WPM과 Farnsworth 간격의 소리나 깜빡이는 빛으로 재생합니다.">
+<meta name="apple-itunes-app" content="app-id=6852920084">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="모스 부호 번역기: 문장을 모스 부호로, 소리로 재생"><meta property="og:description" content="무료 모스 부호 번역기. 문장을 모스 부호로, 모스 부호를 문장으로 바꾸고, 원하는 WPM과 Farnsworth 간격의 소리나 깜빡이는 빛으로 재생합니다.">
+<meta property="og:url" content="https://scottzhu.com/ditline-site/ko/morse-code-translator.html"><meta property="og:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="모스 부호 번역기: 문장을 모스 부호로, 소리로 재생">
+<meta name="twitter:description" content="무료 모스 부호 번역기. 문장을 모스 부호로, 모스 부호를 문장으로 바꾸고, 원하는 WPM과 Farnsworth 간격의 소리나 깜빡이는 빛으로 재생합니다."><meta name="twitter:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/ditline-site/ko/morse-code-translator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/ditline-site/morse-code-translator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/ditline-site/de/morse-code-translator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/ditline-site/es/morse-code-translator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/ditline-site/fr/morse-code-translator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/ditline-site/ja/morse-code-translator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/ditline-site/ko/morse-code-translator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/ditline-site/zh-hans/morse-code-translator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/ditline-site/zh-hant/morse-code-translator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/ditline-site/morse-code-translator.html"><meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "모스 부호 번역기", "url": "https://scottzhu.com/ditline-site/ko/morse-code-translator.html", "description": "무료 모스 부호 번역기. 문장을 모스 부호로, 모스 부호를 문장으로 바꾸고, 원하는 WPM과 Farnsworth 간격의 소리나 깜빡이는 빛으로 재생합니다.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "browserRequirements": "JavaScript가 필요합니다. 소리는 Web Audio API를 사용합니다.", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "ko"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "모스 부호에서 단어 구분은 어떻게 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "모스 부호에서 단어 구분은 슬래시로 쓰고, 문자 사이에는 공백을 넣습니다. 예를 들어 HI THERE는 .... .. / - .... . .-. .입니다. 공백 3개 이상도 단어 구분으로 칩니다."}}, {"@type": "Question", "name": "문자가 물음표로 나오는 이유는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "문자가 물음표로 나오는 것은 두 공백 사이의 점과 선이 국제 모스 부호표의 어떤 문자와도 맞지 않을 때입니다. 보통 두 문자가 붙어 버렸거나 점이나 선이 하나 빠진 경우입니다."}}, {"@type": "Question", "name": "WPM은 얼마로 해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "귀로 배우려면 문자 속도는 15~20 WPM으로 두고 대신 전체 속도(Farnsworth)를 낮추세요. 단어를 듣기만 할 때는 12~20 WPM이 편합니다."}}, {"@type": "Question", "name": "AR이나 SK 같은 약부호는 어떻게 보내나요?", "acceptedAnswer": {"@type": "Answer", "text": "약부호는 <AR>, <SK>, <BT>, <KN>, <SOS>처럼 꺾쇠괄호로 감싸 입력합니다. 글자 사이 간격 없이 한 문자로 보내집니다."}}, {"@type": "Question", "name": "이 페이지는 내 문장을 어딘가로 보내나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요, 이 페이지는 문장을 어디에도 보내지 않습니다. 번역과 소리는 브라우저 안에서 처리됩니다. 입력한 내용은 전송되거나 저장되지 않습니다."}}]}</script>
+</head><body><main>
+<nav><a href="./">Ditline</a><a href="morse-code-translator.html">번역기</a><a href="morse-code-trainer.html">트레이너</a><a href="morse-code-chart.html">모스 부호표</a><a href="../koch-method.html">Koch 방식</a><a href="../support">지원</a></nav>
+<p class="k">무료 도구 · 브라우저에서 작동</p>
+<h1>모스 부호 번역기</h1>
+<p>문장을 입력하면 모스 부호가, 모스 부호를 붙여 넣으면 문장이 나옵니다. 그런 다음 소리로 재생하거나 깜빡이는 빛으로 보세요.</p>
+
+<section class="tool" aria-label="모스 부호 번역기">
+<label for="text">문장</label>
+<textarea id="text" spellcheck="false" autocapitalize="characters" autocomplete="off">SOS</textarea>
+<div class="row"><button type="button" id="play">재생</button><button type="button" class="sec" id="stop" disabled>정지</button><button type="button" class="sec" id="copy">모스 부호 복사</button><button type="button" class="sec" id="swap" title="두 칸 모두 지우기">지우기</button></div>
+<label for="morse">모스 부호 <span class="hint">(. 과 -, 문자 사이는 공백, 단어 사이는 /)</span></label>
+<textarea id="morse" spellcheck="false" autocomplete="off" aria-describedby="mhint"></textarea>
+<p class="hint" id="mhint">어느 칸을 고쳐도 다른 칸이 입력에 맞춰 바뀝니다. 알 수 없는 부호는 ?로 표시됩니다.</p>
+
+<label for="wpm">문자 속도: <span class="val" id="wpmv">20</span> WPM</label>
+<input type="range" id="wpm" min="5" max="40" step="1" value="20">
+<label for="eff">전체 속도(Farnsworth): <span class="val" id="effv">20</span> WPM</label>
+<input type="range" id="eff" min="5" max="40" step="1" value="20" aria-describedby="effhint">
+<p class="hint" id="effhint">문자 속도보다 낮추면 문자와 단어 사이 간격이 늘어납니다.</p>
+<label for="pitch">음높이: <span class="val" id="pitchv">700</span> Hz</label>
+<input type="range" id="pitch" min="400" max="1000" step="10" value="700">
+<label class="check"><input type="checkbox" id="sound" checked> 소리</label>
+<label class="check"><input type="checkbox" id="light" checked> 깜빡이는 빛</label>
+<div class="lamp" id="lamp" role="img" aria-label="모스 빛, 꺼짐">빛</div>
+<div class="row"><button type="button" class="sec" id="full">전체 화면 빛</button></div>
+<p class="hint">전체 화면 빛은 화면 전체를 깜빡입니다. 화면을 탭하거나 Esc를 누르면 끝납니다. 깜빡이는 빛에 민감하다면 사용하지 마세요. iPhone에서는 음량을 높이세요. 무음 스위치가 웹 오디오를 끌 수 있습니다.</p>
+<p class="hint" id="dur" aria-live="polite"></p>
+</section>
+
+<h2>번역기 사용법</h2>
+<p>위 칸에 문장을 입력하거나 붙여 넣으세요. 입력하는 동안 아래에 모스 부호가 나타납니다. 점은 <code>.</code>, 선은 <code>-</code>이고, 문자는 공백으로, 단어는 <code>/</code>로 구분합니다. 이모지나 악센트 문자처럼 모스 부호가 없는 문자는 건너뜁니다. 반대로 바꾸려면 아래 칸에 모스 부호를 입력하거나 붙여 넣으면 위에 문장이 나옵니다. 디코더는 <code>·</code>와 <code>−</code>도 받아들이며, 공백 3개 이상은 단어 구분으로 봅니다.</p>
+<p>재생을 누르면 소리가 납니다. 소리를 끄면 빛만, 깜빡이는 빛을 끄면 소리만 나옵니다. 전체 화면 빛은 화면 전체를 램프로 만들어 신호등처럼 방 건너편 사람에게 비출 수 있습니다.</p>
+<h2>숫자의 의미</h2>
+<p><strong>문자 속도</strong>는 각 문자를 보내는 빠르기로, 분당 단어 수(WPM)로 나타냅니다. 속도는 50단위 길이인 PARIS라는 단어로 잽니다. 20 WPM에서 1단위, 즉 점의 길이는 1200 ÷ 20 = 60 ms입니다. 선은 3단위, 문자 안의 간격은 1, 문자 사이는 3, 단어 사이는 7입니다.</p>
+<p><strong>전체 속도</strong>는 Farnsworth 간격을 씁니다. 문자는 여전히 문자 속도로 재생되지만, 문자와 단어 사이 간격을 늘려(ARRL 공식) 평균이 전체 속도가 되게 합니다. 대부분 이렇게 배웁니다. 각 문자의 실제 소리를 들으면서 문자 사이에 생각할 시간이 생기기 때문입니다. 표준 타이밍을 원하면 두 슬라이더를 같은 값으로 두세요.</p>
+<p><strong>음높이</strong>는 소리의 주파수입니다. 많은 운용자가 550~700 Hz를 좋아합니다. 램프 아래 표시되는 길이는 현재 설정에서 메시지가 걸리는 시간입니다.</p>
+<p>문자 집합은 국제 모스 부호표(ITU-R M.1677-1)로, A~Z, 0~9, 문장 부호 18개이며 <a href="morse-code-chart.html">모스 부호표</a>와 같습니다. 약부호는 <code>&lt;AR&gt;</code>나 <code>&lt;SK&gt;</code>처럼 꺾쇠괄호로 감쌉니다.</p>
+
+<h2 id="faq">자주 묻는 질문</h2>
+<h3>모스 부호에서 단어 구분은 어떻게 쓰나요?</h3>
+<p>모스 부호에서 단어 구분은 슬래시로 쓰고, 문자 사이에는 공백을 넣습니다. 예를 들어 HI THERE는 <code>.... .. / - .... . .-. .</code>입니다. 공백 3개 이상도 단어 구분으로 칩니다.</p>
+<h3>문자가 물음표로 나오는 이유는 무엇인가요?</h3>
+<p>문자가 물음표로 나오는 것은 두 공백 사이의 점과 선이 국제 모스 부호표의 어떤 문자와도 맞지 않을 때입니다. 보통 두 문자가 붙어 버렸거나 점이나 선이 하나 빠진 경우입니다.</p>
+<h3>WPM은 얼마로 해야 하나요?</h3>
+<p>귀로 배우려면 문자 속도는 15~20 WPM으로 두고 대신 전체 속도(Farnsworth)를 낮추세요. 단어를 듣기만 할 때는 12~20 WPM이 편합니다.</p>
+<h3>AR이나 SK 같은 약부호는 어떻게 보내나요?</h3>
+<p>약부호는 &lt;AR&gt;, &lt;SK&gt;, &lt;BT&gt;, &lt;KN&gt;, &lt;SOS&gt;처럼 꺾쇠괄호로 감싸 입력합니다. 글자 사이 간격 없이 한 문자로 보내집니다.</p>
+<h3>이 페이지는 내 문장을 어딘가로 보내나요?</h3>
+<p>아니요, 이 페이지는 문장을 어디에도 보내지 않습니다. 번역과 소리는 브라우저 안에서 처리됩니다. 입력한 내용은 전송되거나 저장되지 않습니다.</p>
+
+<div class="cta"><h2 style="margin-top:0">iPhone에서 전체 기능을</h2><p><strong>Ditline</strong>은 이 페이지의 기능에 더해 브라우저가 잘 못하는 일도 합니다. 마이크로 들은 모스 부호를 해독하고, 화면의 스트레이트 키나 Iambic 패들(A/B 모드)로 키잉하면 보내는 내용을 해독하며, Koch 레슨으로 41개 문자 전부를 가르칩니다(모든 레슨 무료). 소리는 무음 모드와 Bluetooth에서도 납니다. 광고 없음, 계정 없음. 1회 구입인 Ditline Pro로 문구 저장과 해독한 문장 공유가 추가됩니다. iPhone 및 iPad용.</p><p><a class="btn" href="https://apps.apple.com/app/id6852920084?ct=web-ditline-ko">App Store에서 Ditline 받기</a></p></div>
+<p><a href="morse-code-trainer.html">무료 Koch 모스 트레이너</a> · <a href="morse-code-chart.html">모스 부호표</a> · <a href="../koch-method.html">Koch 방식(영어)</a> · <a href="./">← Ditline</a></p>
+<footer>© 2026 Scott Zhu (App Store 개발자 이름: 建慧 朱) · <a href="../privacy">개인정보 처리방침</a> · <a href="../support">지원</a> · <a href="https://scottzhu.com/apps.html">다른 앱</a><!--langs--><br><span class="langs"><a href="../morse-code-translator.html" hreflang="en" lang="en">English</a> · <a href="../de/morse-code-translator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/morse-code-translator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/morse-code-translator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/morse-code-translator.html" hreflang="ja" lang="ja">日本語</a> · <span lang="ko" aria-current="page">한국어</span> · <a href="../zh-hans/morse-code-translator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/morse-code-translator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../morse.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var text = $('text'), morse = $('morse'), lamp = $('lamp'), player = new Morse.Player();
+  function syncFromText() { morse.value = Morse.encode(text.value); updateDur(); }
+  function syncFromMorse() { text.value = Morse.decode(morse.value); updateDur(); }
+  function opts() {
+    var w = +$('wpm').value, e = +$('eff').value;
+    return { wpm: w, effectiveWPM: e < w ? e : null, pitch: +$('pitch').value, sound: $('sound').checked };
+  }
+  function updateDur() {
+    var o = opts(), tl = Morse.timeline(Morse.elements(text.value), o.wpm, o.effectiveWPM);
+    var s = tl.reduce(function (a, x) { return a + x.seconds; }, 0);
+    $('dur').textContent = tl.length ? '이 설정에서 길이: ' + s.toFixed(1) + ' s' : '';
+  }
+  text.addEventListener('input', syncFromText);
+  morse.addEventListener('input', syncFromMorse);
+  [['wpm', 'wpmv'], ['eff', 'effv'], ['pitch', 'pitchv']].forEach(function (p) {
+    $(p[0]).addEventListener('input', function () { $(p[1]).textContent = $(p[0]).value; updateDur(); });
+  });
+  player.onMark = function (on) {
+    if (!$('light').checked) on = false;
+    lamp.classList.toggle('on', on);
+    lamp.setAttribute('aria-label', on ? '모스 빛, 켜짐' : '모스 빛, 꺼짐');
+  };
+  player.onEnd = function () { $('play').disabled = false; $('stop').disabled = true; };
+  $('play').addEventListener('click', function () {
+    var o = opts();
+    if (!o.sound && !$('light').checked) { $('dur').textContent = '재생하려면 소리나 깜빡이는 빛을 켜세요.'; return; }
+    if (o.sound && !(window.AudioContext || window.webkitAudioContext)) { $('dur').textContent = '이 브라우저는 Web Audio를 지원하지 않아 빛만 표시합니다.'; o.sound = false; }
+    if (!player.play(text.value, o)) { $('dur').textContent = '재생할 내용이 없습니다. 먼저 문장을 입력하세요.'; return; }
+    $('play').disabled = true; $('stop').disabled = false; $('stop').focus();
+  });
+  $('stop').addEventListener('click', function () { player.stop(); $('play').focus(); });
+  $('copy').addEventListener('click', function () {
+    var b = $('copy');
+    function done(ok) { b.textContent = ok ? '복사됨' : '선택해서 복사하세요'; setTimeout(function () { b.textContent = '모스 부호 복사'; }, 1500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(morse.value).then(function () { done(true); }, function () { morse.select(); done(false); });
+    else { morse.select(); done(document.execCommand && document.execCommand('copy')); }
+  });
+  $('swap').addEventListener('click', function () { player.stop(); text.value = ''; morse.value = ''; updateDur(); text.focus(); });
+  function exitFull() { lamp.classList.remove('full'); lamp.removeAttribute('tabindex'); $('full').focus(); }
+  $('full').addEventListener('click', function () {
+    lamp.classList.add('full'); lamp.setAttribute('tabindex', '0'); lamp.focus();
+    if (!player.playing) $('play').click();
+  });
+  lamp.addEventListener('click', function () { if (lamp.classList.contains('full')) exitFull(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lamp.classList.contains('full')) exitFull(); });
+  var q = new URLSearchParams(location.search).get('text');
+  if (q) text.value = q.slice(0, 500);
+  syncFromText();
+})();
+</script>
+</body></html>

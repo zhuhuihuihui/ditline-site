@@ -1,0 +1,122 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>摩尔斯电码翻译器：文字转摩尔斯，带声音播放</title>
+<meta name="description" content="免费摩尔斯电码翻译器：文字转摩尔斯、摩尔斯转文字，并按你的 WPM 和 Farnsworth 间隔以声音或闪烁灯光播放。">
+<meta name="apple-itunes-app" content="app-id=6852920084">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="摩尔斯电码翻译器：文字转摩尔斯，带声音播放"><meta property="og:description" content="免费摩尔斯电码翻译器：文字转摩尔斯、摩尔斯转文字，并按你的 WPM 和 Farnsworth 间隔以声音或闪烁灯光播放。">
+<meta property="og:url" content="https://scottzhu.com/ditline-site/zh-hans/morse-code-translator.html"><meta property="og:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="摩尔斯电码翻译器：文字转摩尔斯，带声音播放">
+<meta name="twitter:description" content="免费摩尔斯电码翻译器：文字转摩尔斯、摩尔斯转文字，并按你的 WPM 和 Farnsworth 间隔以声音或闪烁灯光播放。"><meta name="twitter:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/ditline-site/zh-hans/morse-code-translator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/ditline-site/morse-code-translator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/ditline-site/de/morse-code-translator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/ditline-site/es/morse-code-translator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/ditline-site/fr/morse-code-translator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/ditline-site/ja/morse-code-translator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/ditline-site/ko/morse-code-translator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/ditline-site/zh-hans/morse-code-translator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/ditline-site/zh-hant/morse-code-translator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/ditline-site/morse-code-translator.html"><meta property="og:locale" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "摩尔斯电码翻译器", "url": "https://scottzhu.com/ditline-site/zh-hans/morse-code-translator.html", "description": "免费摩尔斯电码翻译器：文字转摩尔斯、摩尔斯转文字，并按你的 WPM 和 Farnsworth 间隔以声音或闪烁灯光播放。", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "browserRequirements": "需要 JavaScript。声音使用 Web Audio API。", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "zh-Hans"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hans", "mainEntity": [{"@type": "Question", "name": "摩尔斯电码里怎么写单词间隔？", "acceptedAnswer": {"@type": "Answer", "text": "摩尔斯电码的单词间隔用斜杠表示，字符之间用空格，例如 HI THERE 写作 .... .. / - .... . .-. .。三个或更多空格也算单词间隔。"}}, {"@type": "Question", "name": "为什么有个字符显示成问号？", "acceptedAnswer": {"@type": "Answer", "text": "字符显示成问号，是因为两个空格之间的点和划不对应国际摩尔斯电码表中的任何字符。通常是两个字符连在了一起，或者少了一个点或划。"}}, {"@type": "Question", "name": "应该用多少 WPM？", "acceptedAnswer": {"@type": "Answer", "text": "想靠耳朵学，就把字符速度保持在 15 到 20 WPM，改为调低整体速度（Farnsworth）。只想听一个词，12 到 20 WPM 比较舒服。"}}, {"@type": "Question", "name": "怎么发送 AR 或 SK 这样的程序信号？", "acceptedAnswer": {"@type": "Answer", "text": "程序信号要写在尖括号里输入，比如 <AR>、<SK>、<BT>、<KN> 或 <SOS>。它会作为一个字符发送，字母之间没有间隔。"}}, {"@type": "Question", "name": "这个页面会把我的文字发送到别处吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会，这个页面不会把你的文字发送到任何地方。翻译和声音都在你的浏览器中完成。你输入的内容不会被发送或保存。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Ditline</a><a href="morse-code-translator.html">翻译器</a><a href="morse-code-trainer.html">训练</a><a href="morse-code-chart.html">摩尔斯码表</a><a href="../koch-method.html">Koch 方法</a><a href="../support">支持</a></nav>
+<p class="k">免费工具 · 在浏览器中运行</p>
+<h1>摩尔斯电码翻译器</h1>
+<p>输入文字得到摩尔斯电码，或粘贴摩尔斯得到文字。然后以声音播放，或看它闪烁。</p>
+
+<section class="tool" aria-label="摩尔斯电码翻译器">
+<label for="text">文字</label>
+<textarea id="text" spellcheck="false" autocapitalize="characters" autocomplete="off">SOS</textarea>
+<div class="row"><button type="button" id="play">播放</button><button type="button" class="sec" id="stop" disabled>停止</button><button type="button" class="sec" id="copy">复制摩尔斯</button><button type="button" class="sec" id="swap" title="清空两个输入框">清空</button></div>
+<label for="morse">摩尔斯电码 <span class="hint">（. 和 -，字符之间空格，单词之间 /）</span></label>
+<textarea id="morse" spellcheck="false" autocomplete="off" aria-describedby="mhint"></textarea>
+<p class="hint" id="mhint">编辑任一输入框，另一个会随输入更新。无法识别的代码显示为 ?。</p>
+
+<label for="wpm">字符速度：<span class="val" id="wpmv">20</span> WPM</label>
+<input type="range" id="wpm" min="5" max="40" step="1" value="20">
+<label for="eff">整体速度（Farnsworth）：<span class="val" id="effv">20</span> WPM</label>
+<input type="range" id="eff" min="5" max="40" step="1" value="20" aria-describedby="effhint">
+<p class="hint" id="effhint">低于字符速度时，会加长字符和单词之间的间隔。</p>
+<label for="pitch">音调：<span class="val" id="pitchv">700</span> Hz</label>
+<input type="range" id="pitch" min="400" max="1000" step="10" value="700">
+<label class="check"><input type="checkbox" id="sound" checked> 声音</label>
+<label class="check"><input type="checkbox" id="light" checked> 闪烁灯光</label>
+<div class="lamp" id="lamp" role="img" aria-label="摩尔斯灯，灭">灯光</div>
+<div class="row"><button type="button" class="sec" id="full">全屏灯光</button></div>
+<p class="hint">全屏灯光会让整个屏幕闪烁；点一下或按 Esc 退出。如果闪光让你不适，请不要使用。在 iPhone 上请调高音量；静音开关可能会让网页声音静音。</p>
+<p class="hint" id="dur" aria-live="polite"></p>
+</section>
+
+<h2>如何使用翻译器</h2>
+<p>在上方输入框输入或粘贴文字，摩尔斯电码会随着输入出现在下方：点是 <code>.</code>，划是 <code>-</code>，字符之间用空格分隔，单词之间用 <code>/</code>。没有摩尔斯电码的字符，比如表情符号或带重音的字母，会被跳过。反过来，在下方输入框输入或粘贴摩尔斯，文字就会出现在上方。解码器也接受 <code>·</code> 和 <code>−</code>，三个或更多空格算作单词间隔。</p>
+<p>按“播放”就能听到。取消勾选“声音”只看灯光，取消勾选“闪烁灯光”只听声音。全屏灯光把整个屏幕变成一盏灯，可以像信号灯一样对着房间另一头的人。</p>
+<h2>数字的含义</h2>
+<p><strong>字符速度</strong>是每个字符发送的快慢，单位是每分钟单词数（WPM）。速度用单词 PARIS 来衡量，它长 50 个时间单位。20 WPM 时，一个单位（一个点的长度）是 1200 ÷ 20 = 60 毫秒。划是 3 个单位，字符内部的间隔是 1，字符之间是 3，单词之间是 7。</p>
+<p><strong>整体速度</strong>使用 Farnsworth 间隔。字符仍按字符速度播放，但字符和单词之间的间隔会被拉长（ARRL 公式），使平均速度等于整体速度。大多数人都是这样学的：你听到每个字符真实的声音，字符之间又有时间思考。两个滑块设成相同数值就是标准节奏。</p>
+<p><strong>音调</strong>是声音的频率。很多报务员喜欢 550 到 700 Hz。灯下方显示的时长是按你的设置播放这条信息所需的时间。</p>
+<p>字符集是国际摩尔斯电码表（ITU-R M.1677-1）：A 到 Z、0 到 9 以及 18 个标点，和<a href="morse-code-chart.html">摩尔斯码表</a>一致。程序信号写在尖括号里，比如 <code>&lt;AR&gt;</code> 或 <code>&lt;SK&gt;</code>。</p>
+
+<h2 id="faq">常见问题</h2>
+<h3>摩尔斯电码里怎么写单词间隔？</h3>
+<p>摩尔斯电码的单词间隔用斜杠表示，字符之间用空格，例如 HI THERE 写作 <code>.... .. / - .... . .-. .</code>。三个或更多空格也算单词间隔。</p>
+<h3>为什么有个字符显示成问号？</h3>
+<p>字符显示成问号，是因为两个空格之间的点和划不对应国际摩尔斯电码表中的任何字符。通常是两个字符连在了一起，或者少了一个点或划。</p>
+<h3>应该用多少 WPM？</h3>
+<p>想靠耳朵学，就把字符速度保持在 15 到 20 WPM，改为调低整体速度（Farnsworth）。只想听一个词，12 到 20 WPM 比较舒服。</p>
+<h3>怎么发送 AR 或 SK 这样的程序信号？</h3>
+<p>程序信号要写在尖括号里输入，比如 &lt;AR&gt;、&lt;SK&gt;、&lt;BT&gt;、&lt;KN&gt; 或 &lt;SOS&gt;。它会作为一个字符发送，字母之间没有间隔。</p>
+<h3>这个页面会把我的文字发送到别处吗？</h3>
+<p>不会，这个页面不会把你的文字发送到任何地方。翻译和声音都在你的浏览器中完成。你输入的内容不会被发送或保存。</p>
+
+<div class="cta"><h2 style="margin-top:0">在 iPhone 上获取完整版</h2><p><strong>Ditline</strong> 能做这个页面能做的一切，还能做浏览器做不好的事：解码通过麦克风听到的摩尔斯，让你用屏幕手键或 Iambic 双桨键（A 或 B 模式）发报并实时解码，用 Koch 课程教会全部 41 个字符，所有课程免费。它的声音在静音模式和蓝牙下也能播放。没有广告，无需账户。Ditline Pro 一次购买，增加常用短语和分享解码文字。适用于 iPhone 和 iPad。</p><p><a class="btn" href="https://apps.apple.com/app/id6852920084?ct=web-ditline-zh-hans">在 App Store 获取 Ditline</a></p></div>
+<p><a href="morse-code-trainer.html">免费 Koch 摩尔斯训练器</a> · <a href="morse-code-chart.html">摩尔斯码表</a> · <a href="../koch-method.html">Koch 方法（英文）</a> · <a href="./">← Ditline</a></p>
+<footer>© 2026 Scott Zhu（App Store 开发者名称：建慧 朱） · <a href="../privacy">隐私政策</a> · <a href="../support">支持</a> · <a href="https://scottzhu.com/apps.html">更多 App</a><!--langs--><br><span class="langs"><a href="../morse-code-translator.html" hreflang="en" lang="en">English</a> · <a href="../de/morse-code-translator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/morse-code-translator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/morse-code-translator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/morse-code-translator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/morse-code-translator.html" hreflang="ko" lang="ko">한국어</a> · <span lang="zh-Hans" aria-current="page">简体中文</span> · <a href="../zh-hant/morse-code-translator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../morse.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var text = $('text'), morse = $('morse'), lamp = $('lamp'), player = new Morse.Player();
+  function syncFromText() { morse.value = Morse.encode(text.value); updateDur(); }
+  function syncFromMorse() { text.value = Morse.decode(morse.value); updateDur(); }
+  function opts() {
+    var w = +$('wpm').value, e = +$('eff').value;
+    return { wpm: w, effectiveWPM: e < w ? e : null, pitch: +$('pitch').value, sound: $('sound').checked };
+  }
+  function updateDur() {
+    var o = opts(), tl = Morse.timeline(Morse.elements(text.value), o.wpm, o.effectiveWPM);
+    var s = tl.reduce(function (a, x) { return a + x.seconds; }, 0);
+    $('dur').textContent = tl.length ? '按当前设置的时长：' + s.toFixed(1) + ' 秒' : '';
+  }
+  text.addEventListener('input', syncFromText);
+  morse.addEventListener('input', syncFromMorse);
+  [['wpm', 'wpmv'], ['eff', 'effv'], ['pitch', 'pitchv']].forEach(function (p) {
+    $(p[0]).addEventListener('input', function () { $(p[1]).textContent = $(p[0]).value; updateDur(); });
+  });
+  player.onMark = function (on) {
+    if (!$('light').checked) on = false;
+    lamp.classList.toggle('on', on);
+    lamp.setAttribute('aria-label', on ? '摩尔斯灯，亮' : '摩尔斯灯，灭');
+  };
+  player.onEnd = function () { $('play').disabled = false; $('stop').disabled = true; };
+  $('play').addEventListener('click', function () {
+    var o = opts();
+    if (!o.sound && !$('light').checked) { $('dur').textContent = '请打开“声音”或“闪烁灯光”再播放。'; return; }
+    if (o.sound && !(window.AudioContext || window.webkitAudioContext)) { $('dur').textContent = '此浏览器不支持 Web Audio，只显示灯光。'; o.sound = false; }
+    if (!player.play(text.value, o)) { $('dur').textContent = '没有可播放的内容：请先输入文字。'; return; }
+    $('play').disabled = true; $('stop').disabled = false; $('stop').focus();
+  });
+  $('stop').addEventListener('click', function () { player.stop(); $('play').focus(); });
+  $('copy').addEventListener('click', function () {
+    var b = $('copy');
+    function done(ok) { b.textContent = ok ? '已复制' : '请选中后复制'; setTimeout(function () { b.textContent = '复制摩尔斯'; }, 1500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(morse.value).then(function () { done(true); }, function () { morse.select(); done(false); });
+    else { morse.select(); done(document.execCommand && document.execCommand('copy')); }
+  });
+  $('swap').addEventListener('click', function () { player.stop(); text.value = ''; morse.value = ''; updateDur(); text.focus(); });
+  function exitFull() { lamp.classList.remove('full'); lamp.removeAttribute('tabindex'); $('full').focus(); }
+  $('full').addEventListener('click', function () {
+    lamp.classList.add('full'); lamp.setAttribute('tabindex', '0'); lamp.focus();
+    if (!player.playing) $('play').click();
+  });
+  lamp.addEventListener('click', function () { if (lamp.classList.contains('full')) exitFull(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lamp.classList.contains('full')) exitFull(); });
+  var q = new URLSearchParams(location.search).get('text');
+  if (q) text.value = q.slice(0, 500);
+  syncFromText();
+})();
+</script>
+</body></html>

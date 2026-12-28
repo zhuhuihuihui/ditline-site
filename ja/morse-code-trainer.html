@@ -1,0 +1,131 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koch法モールス練習：ブラウザで無料でモールス信号を覚える</title>
+<meta name="description" content="無料のKoch法モールス練習。5文字ずつのグループを聞いて書き取り、90%で次の文字を解放します。進捗はこのブラウザに保存されます。">
+<meta name="apple-itunes-app" content="app-id=6852920084">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Koch法モールス練習：ブラウザで無料でモールス信号を覚える"><meta property="og:description" content="無料のKoch法モールス練習。5文字ずつのグループを聞いて書き取り、90%で次の文字を解放します。進捗はこのブラウザに保存されます。">
+<meta property="og:url" content="https://scottzhu.com/ditline-site/ja/morse-code-trainer.html"><meta property="og:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Koch法モールス練習：ブラウザで無料でモールス信号を覚える">
+<meta name="twitter:description" content="無料のKoch法モールス練習。5文字ずつのグループを聞いて書き取り、90%で次の文字を解放します。進捗はこのブラウザに保存されます。"><meta name="twitter:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/ditline-site/ja/morse-code-trainer.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/ditline-site/morse-code-trainer.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/ditline-site/de/morse-code-trainer.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/ditline-site/es/morse-code-trainer.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/ditline-site/fr/morse-code-trainer.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/ditline-site/ja/morse-code-trainer.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/ditline-site/ko/morse-code-trainer.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/ditline-site/zh-hans/morse-code-trainer.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/ditline-site/zh-hant/morse-code-trainer.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/ditline-site/morse-code-trainer.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Koch法モールス練習", "url": "https://scottzhu.com/ditline-site/ja/morse-code-trainer.html", "description": "無料のKoch法モールス練習。5文字ずつのグループを聞いて書き取り、90%で次の文字を解放します。", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "browserRequirements": "JavaScriptが必要です。音声にはWeb Audio APIを使います。", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "練習がたった2文字から始まるのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "練習が2文字から始まるのは、それがKoch法だからです。KとMだけなら実際の速度ですぐに90%に届き、新しい文字は音で覚えた文字と比べながら覚えられます。"}}, {"@type": "Question", "name": "スコアはどう計算されますか？", "acceptedAnswer": {"@type": "Answer", "text": "スコアは、空白を無視し、書き取りと送信内容を1文字ずつ比べて計算します。抜け・誤り・余分な文字は1つにつき1つ減点です。90%以上で次の文字が解放されます。"}}, {"@type": "Question", "name": "進捗は保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、進捗は保存されますが、このブラウザのローカルストレージだけです。サイトデータを消去したり別のブラウザを使ったりすると、2文字からやり直しになります。"}}, {"@type": "Question", "name": "どの速度で練習すればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "練習では文字速度を20 WPM、少なくとも15 WPMにし、考える時間を取るため全体速度は10 WPMなど低めにします。上達に合わせて全体速度を上げてください。"}}, {"@type": "Question", "name": "文字はどの順番で追加されますか？", "acceptedAnswer": {"@type": "Answer", "text": "文字はLCWOの順番で追加されます：K M U R E S N A P T L W I . J Z = F O Y , V G 5 / Q 9 2 H 3 8 B ? 4 7 C 1 D 6 0 X、全41文字です。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Ditline</a><a href="morse-code-translator.html">変換</a><a href="morse-code-trainer.html">練習</a><a href="morse-code-chart.html">モールス符号表</a><a href="../koch-method.html">Koch法</a><a href="../support">サポート</a></nav>
+<p class="k">無料ツール · ブラウザで動作</p>
+<h1>Koch法モールス信号練習</h1>
+<p>5文字×5グループを聞いて書き取り、90%正解すると次の文字が解放されます。</p>
+
+<section class="tool" aria-label="Koch法モールス信号練習">
+<p style="margin-top:0">文字数：<strong id="lvl">2 / 41</strong></p>
+<p class="hint">新しい文字</p>
+<p class="big" id="newest" aria-live="polite">M --</p>
+<div class="row"><button type="button" class="sec" id="hear">M を聞く</button><button type="button" class="sec" id="down" aria-label="最新の文字を外す">− 文字</button><button type="button" class="sec" id="up" aria-label="次の文字を追加">+ 文字</button></div>
+<p class="hint" id="set">K M</p>
+<div class="row"><button type="button" id="start">レッスン開始</button><button type="button" class="sec" id="replay" disabled>もう一度</button><button type="button" class="sec" id="stop" disabled>停止</button></div>
+<label for="copy">あなたの書き取り</label>
+<input type="text" id="copy" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="聞こえた文字を入力" disabled>
+<div class="row"><button type="button" id="check" disabled>採点</button></div>
+<div id="result" aria-live="polite"></div>
+<details style="margin-top:16px"><summary>速度と音</summary>
+<label for="wpm">文字速度：<span class="val" id="wpmv">20</span> WPM</label>
+<input type="range" id="wpm" min="5" max="40" step="1" value="20">
+<label for="eff">全体速度（Farnsworth）：<span class="val" id="effv">10</span> WPM</label>
+<input type="range" id="eff" min="5" max="40" step="1" value="10">
+<label for="pitch">音程：<span class="val" id="pitchv">700</span> Hz</label>
+<input type="range" id="pitch" min="400" max="1000" step="10" value="700">
+<div class="row"><button type="button" class="sec" id="reset">KとMからやり直す</button></div>
+</details>
+<p class="hint">進捗と設定はこのブラウザにのみ保存されます。iPhoneでは音量を上げてください。消音スイッチでWebの音声が消えることがあります。</p>
+</section>
+
+<h2>練習ツールの使い方</h2>
+<ol><li>「聞く」を押して新しい文字の音を覚えます。符号表で調べず、リズムで覚えてください。</li>
+<li>「レッスン開始」を押します。解放済みの文字から選ばれた25文字が5文字ずつ流れます。最新の文字は2倍の頻度で出ます。</li>
+<li>聞こえた文字をその都度入力します。聞き逃したら飛ばして続けてください。考え込まないことが大切です。空白は関係ありません。</li>
+<li>「採点」を押します。90%以上で次の文字が解放されます。届かなければ同じレベルでもう一度レッスンをします。</li></ol>
+<p>週1回の長い練習より、毎日10〜20分のほうが効果的です。伸び悩む文字もありますが、合格するまで同じレッスンを続けましょう。</p>
+<h2>数値の意味</h2>
+<p><strong>文字数</strong>は41文字のうち解放した数で、順番はLCWOのKoch順です：K M U R E S N A P T L W I . J Z = F O Y , V G 5 / Q 9 2 H 3 8 B ? 4 7 C 1 D 6 0 X。<strong>スコア</strong>は、送信された文字と入力した文字の編集距離を送信した25文字で割り、1から引いた値です。抜け・誤り・余分な文字は1つにつき4%減ります。聞き逃した文字が一覧表示されるので、どの音に注意すべきかがわかります。</p>
+<p><strong>文字速度</strong>は各文字が鳴る速さで、PARISを基準にした1分あたりの語数です（20 WPMで短点は60 ms）。<strong>全体速度</strong>はFarnsworth間隔で文字間を伸ばし、1文字ずつ聞き分ける時間を作ります。初期値の文字速度20 WPM・全体速度10 WPM・音程700 HzはDitlineアプリと同じです。<a href="../koch-method.html">Koch法が効果的な理由</a>（英語）もどうぞ。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>練習がたった2文字から始まるのはなぜですか？</h3>
+<p>練習が2文字から始まるのは、それがKoch法だからです。KとMだけなら実際の速度ですぐに90%に届き、新しい文字は音で覚えた文字と比べながら覚えられます。</p>
+<h3>スコアはどう計算されますか？</h3>
+<p>スコアは、空白を無視し、書き取りと送信内容を1文字ずつ比べて計算します。抜け・誤り・余分な文字は1つにつき1つ減点です。90%以上で次の文字が解放されます。</p>
+<h3>進捗は保存されますか？</h3>
+<p>はい、進捗は保存されますが、このブラウザのローカルストレージだけです。サイトデータを消去したり別のブラウザを使ったりすると、2文字からやり直しになります。</p>
+<h3>どの速度で練習すればいいですか？</h3>
+<p>練習では文字速度を20 WPM、少なくとも15 WPMにし、考える時間を取るため全体速度は10 WPMなど低めにします。上達に合わせて全体速度を上げてください。</p>
+<h3>文字はどの順番で追加されますか？</h3>
+<p>文字はLCWOの順番で追加されます：K M U R E S N A P T L W I . J Z = F O Y , V G 5 / Q 9 2 H 3 8 B ? 4 7 C 1 D 6 0 X、全41文字です。</p>
+
+<div class="cta"><h2 style="margin-top:0">iPhoneでフル機能を</h2><p><strong>Ditline</strong>なら同じKoch法コース（レッスンはすべて無料）をポケットに入れて持ち歩けます。音はマナーモードでもBluetoothでも鳴ります。タップで音が鳴るモールス符号表、打鍵を解読する画面上の縦振れ電鍵とIambicパドル、マイクでモールスを解読する受信タブも備えています。広告なし、アカウント不要。買い切りのDitline Proでフレーズ保存と解読文の共有が加わります。iPhone・iPad対応。</p><p><a class="btn" href="https://apps.apple.com/app/id6852920084?ct=web-ditline-ja">App Store で Ditline を入手</a></p></div>
+<p><a href="morse-code-translator.html">無料のモールス信号変換</a> · <a href="../koch-method.html">Koch法（英語）</a> · <a href="morse-code-chart.html">モールス符号表</a> · <a href="./">← Ditline</a></p>
+<footer>© 2026 Scott Zhu (App Store のデベロッパ名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">その他のアプリ</a><!--langs--><br><span class="langs"><a href="../morse-code-trainer.html" hreflang="en" lang="en">English</a> · <a href="../de/morse-code-trainer.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/morse-code-trainer.html" hreflang="es" lang="es">Español</a> · <a href="../fr/morse-code-trainer.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/morse-code-trainer.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/morse-code-trainer.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/morse-code-trainer.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../morse.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var KEY = 'ditline.web.koch', player = new Morse.Player(), lesson = '';
+  var st = { level: 2, wpm: 20, eff: 10, pitch: 700 };
+  try { var saved = JSON.parse(localStorage.getItem(KEY) || '{}'); Object.keys(st).forEach(function (k) { if (typeof saved[k] === 'number') st[k] = saved[k]; }); } catch (e) {}
+  st.level = Math.min(Math.max(Math.round(st.level), 2), Morse.KOCH.length);
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  function opts() { return { wpm: st.wpm, effectiveWPM: st.eff < st.wpm ? st.eff : null, pitch: st.pitch }; }
+  function render() {
+    var n = Morse.KOCH[st.level - 1];
+    $('lvl').textContent = st.level + ' / ' + Morse.KOCH.length;
+    $('newest').textContent = n + '  ' + Morse.TABLE[n];
+    $('hear').textContent = n + ' を聞く';
+    $('set').textContent = '解放済み: ' + Morse.KOCH.slice(0, st.level).join(' ');
+    $('down').disabled = st.level <= 2; $('up').disabled = st.level >= Morse.KOCH.length;
+    ['wpm', 'eff', 'pitch'].forEach(function (k) { $(k).value = st[k]; $(k + 'v').textContent = st[k]; });
+  }
+  function playing(on) { $('stop').disabled = !on; $('start').disabled = on; $('replay').disabled = on || !lesson; }
+  player.onEnd = function () { playing(false); if (lesson) $('copy').focus(); };
+  function noAudio() { if (!(window.AudioContext || window.webkitAudioContext)) { $('result').innerHTML = '<p class="bad">このブラウザはWeb Audioに対応していないため、音を再生できません。</p>'; return true; } return false; }
+  $('hear').addEventListener('click', function () {
+    if (noAudio()) return;
+    var n = Morse.KOCH[st.level - 1];
+    var o = opts(); o.effectiveWPM = null;
+    player.play(n + ' ' + n + ' ' + n, o); playing(true);
+  });
+  $('start').addEventListener('click', function () {
+    if (noAudio()) return;
+    lesson = Morse.kochLesson(st.level);
+    $('copy').value = ''; $('copy').disabled = false; $('check').disabled = false; $('result').innerHTML = '';
+    player.play(lesson, opts()); playing(true); $('copy').focus();
+  });
+  $('replay').addEventListener('click', function () { if (lesson) { player.play(lesson, opts()); playing(true); $('copy').focus(); } });
+  $('stop').addEventListener('click', function () { player.stop(); });
+  function check() {
+    if (!lesson) return;
+    player.stop();
+    var acc = Morse.accuracy(lesson, $('copy').value), miss = Morse.missed(lesson, $('copy').value), pct = Math.round(acc * 100);
+    var up = acc >= Morse.PASS && st.level < Morse.KOCH.length;
+    var html = '<p class="score ' + (acc >= Morse.PASS ? 'ok' : 'bad') + '">' + pct + '% 正解</p>';
+    html += '<p>送信: <code>' + lesson + '</code></p>';
+    if (miss.length) html += '<p>聞き逃し: <code>' + miss.join(' ') + '</code></p>';
+    if (up) { st.level++; html += '<p class="ok">新しい文字を解放: <strong>' + Morse.KOCH[st.level - 1] + '</strong>。「聞く」を押して覚えましょう。</p>'; }
+    else if (acc >= Morse.PASS) html += '<p class="ok">全41文字を覚えました。練習を続けて速度を上げましょう。</p>';
+    else html += '<p>90%で次の文字が解放されます。「レッスン開始」を押してもう一度挑戦しましょう。</p>';
+    $('result').innerHTML = html;
+    lesson = ''; $('check').disabled = true; $('copy').disabled = true; playing(false);
+    save(); render();
+  }
+  $('check').addEventListener('click', check);
+  $('copy').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+  $('down').addEventListener('click', function () { if (st.level > 2) { st.level--; save(); render(); } });
+  $('up').addEventListener('click', function () { if (st.level < Morse.KOCH.length) { st.level++; save(); render(); } });
+  ['wpm', 'eff', 'pitch'].forEach(function (k) {
+    $(k).addEventListener('input', function () { st[k] = +$(k).value; $(k + 'v').textContent = st[k]; save(); });
+  });
+  $('reset').addEventListener('click', function () { if (confirm('KとMからやり直しますか？')) { st = { level: 2, wpm: 20, eff: 10, pitch: 700 }; save(); render(); $('result').innerHTML = ''; } });
+  render();
+})();
+</script>
+</body></html>
