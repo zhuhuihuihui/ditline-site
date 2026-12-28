@@ -1,0 +1,158 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morse Code Trainer: Free Koch Method Lessons Online</title>
+<meta name="description" content="Learn Morse code by ear in your browser with the Koch method: start with K and M at full speed and unlock a new character each time you copy 90%.">
+<link rel="canonical" href="https://scottzhu.com/ditline-site/morse-code-trainer.html">
+<meta name="apple-itunes-app" content="app-id=6852920084">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Morse Code Trainer: Free Koch Method Lessons Online">
+<meta property="og:description" content="Learn Morse code by ear in your browser with the Koch method: start with K and M at full speed and unlock a new character each time you copy 90%.">
+<meta property="og:url" content="https://scottzhu.com/ditline-site/morse-code-trainer.html"><meta property="og:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Morse Code Trainer: Free Koch Method Lessons Online">
+<meta name="twitter:description" content="Learn Morse code by ear in your browser with the Koch method: start with K and M at full speed and unlock a new character each time you copy 90%."><meta name="twitter:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Koch Morse Code Trainer",
+ "url": "https://scottzhu.com/ditline-site/morse-code-trainer.html",
+ "description": "Learn Morse code by ear in your browser with the Koch method: start with K and M at full speed and unlock a new character each time you copy 90%.",
+ "applicationCategory": "EducationalApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript and the Web Audio API.",
+ "isAccessibleForFree": true,
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+ "author": {"@type": "Person", "name": "Scott Zhu", "url": "https://scottzhu.com/"}
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {"@type": "Question", "name": "Why does the trainer start with only two characters?", "acceptedAnswer": {"@type": "Answer", "text": "That is the Koch method. With K and M only, you can hit 90% quickly at full speed, and every new character is learned against ones you already know by sound."}},
+  {"@type": "Question", "name": "How is my score worked out?", "acceptedAnswer": {"@type": "Answer", "text": "Spaces are ignored and your copy is compared with what was sent, character by character. Each missed, wrong or extra character costs one. 90% or better unlocks the next character."}},
+  {"@type": "Question", "name": "Is my progress saved?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in this browser only, using local storage. Clearing site data or using another browser starts you at two characters again."}},
+  {"@type": "Question", "name": "What speed should I train at?", "acceptedAnswer": {"@type": "Answer", "text": "Keep the character speed at 20 WPM, or at least 15, and use a lower overall speed, such as 10 WPM, to get thinking time. Raise the overall speed as you improve."}},
+  {"@type": "Question", "name": "In what order are characters added?", "acceptedAnswer": {"@type": "Answer", "text": "The LCWO order: K M U R E S N A P T L W I . J Z = F O Y , V G 5 / Q 9 2 H 3 8 B ? 4 7 C 1 D 6 0 X, 41 characters in all."}}
+ ]
+}
+</script>
+</head><body><main>
+<nav><a href="./">Ditline</a><a href="morse-code-translator.html">Translator</a><a href="morse-code-trainer.html">Trainer</a><a href="morse-code-chart.html">Morse chart</a><a href="koch-method.html">Koch method</a><a href="support">Support</a></nav>
+<p class="k">Free tool · works in your browser</p>
+<h1>Koch Morse code trainer</h1>
+<p>Listen to five groups of five characters, type what you hear, and score 90% to unlock the next character.</p>
+
+<section class="tool" aria-label="Koch Morse code trainer">
+<p style="margin-top:0">Characters: <strong id="lvl">2 of 41</strong></p>
+<p class="hint">New character</p>
+<p class="big" id="newest" aria-live="polite">M --</p>
+<div class="row"><button type="button" class="sec" id="hear">Hear M</button><button type="button" class="sec" id="down" aria-label="Remove the newest character">− character</button><button type="button" class="sec" id="up" aria-label="Add the next character">+ character</button></div>
+<p class="hint" id="set">K M</p>
+<div class="row"><button type="button" id="start">Start lesson</button><button type="button" class="sec" id="replay" disabled>Replay</button><button type="button" class="sec" id="stop" disabled>Stop</button></div>
+<label for="copy">Your copy</label>
+<input type="text" id="copy" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Type what you hear" disabled>
+<div class="row"><button type="button" id="check" disabled>Check</button></div>
+<div id="result" aria-live="polite"></div>
+<details style="margin-top:16px"><summary>Speed and tone</summary>
+<label for="wpm">Character speed: <span class="val" id="wpmv">20</span> WPM</label>
+<input type="range" id="wpm" min="5" max="40" step="1" value="20">
+<label for="eff">Overall speed (Farnsworth): <span class="val" id="effv">10</span> WPM</label>
+<input type="range" id="eff" min="5" max="40" step="1" value="10">
+<label for="pitch">Tone pitch: <span class="val" id="pitchv">700</span> Hz</label>
+<input type="range" id="pitch" min="400" max="1000" step="10" value="700">
+<div class="row"><button type="button" class="sec" id="reset">Start over at K and M</button></div>
+</details>
+<p class="hint">Progress and settings are saved in this browser only. On iPhone, turn the volume up; the silent switch can mute web audio.</p>
+</section>
+
+<h2>How to use the trainer</h2>
+<ol><li>Press Hear to learn the sound of the new character. Don't look it up on a chart; learn the rhythm.</li>
+<li>Press Start lesson. You hear 25 random characters in groups of five, drawn from the characters you've unlocked. The newest one comes up twice as often.</li>
+<li>Type each character as you hear it. If you miss one, skip it and keep going; don't stop to think. Spaces don't matter.</li>
+<li>Press Check. At 90% or better the next character unlocks. Below that, run another lesson at the same level.</li></ol>
+<p>Ten to twenty minutes a day works better than one long session a week. Expect to stall on some characters; stay on the lesson until you pass it.</p>
+<h2>What the numbers mean</h2>
+<p><strong>Characters</strong> is how many of the 41 you have unlocked, in the LCWO Koch order: K M U R E S N A P T L W I . J Z = F O Y , V G 5 / Q 9 2 H 3 8 B ? 4 7 C 1 D 6 0 X. The <strong>score</strong> is 1 minus the edit distance between what was sent and what you typed, divided by the 25 characters sent: each missed, wrong or extra character costs 4%. The trainer lists the characters you missed so you know which sounds to listen for.</p>
+<p><strong>Character speed</strong> is how fast each character plays, in words per minute based on the word PARIS (at 20 WPM a dot is 60 ms). <strong>Overall speed</strong> stretches the gaps between characters with Farnsworth spacing, so you get time to recognise each one. The defaults, 20 WPM characters at 10 WPM overall and a 700 Hz tone, match the Ditline app. Read more on <a href="koch-method.html">why the Koch method works</a>.</p>
+
+<h2>FAQ</h2>
+<h3>Why does the trainer start with only two characters?</h3>
+<p>That is the Koch method. With K and M only, you can hit 90% quickly at full speed, and every new character is learned against ones you already know by sound.</p>
+<h3>How is my score worked out?</h3>
+<p>Spaces are ignored and your copy is compared with what was sent, character by character. Each missed, wrong or extra character costs one. 90% or better unlocks the next character.</p>
+<h3>Is my progress saved?</h3>
+<p>Yes, in this browser only, using local storage. Clearing site data or using another browser starts you at two characters again.</p>
+<h3>What speed should I train at?</h3>
+<p>Keep the character speed at 20 WPM, or at least 15, and use a lower overall speed, such as 10 WPM, to get thinking time. Raise the overall speed as you improve.</p>
+<h3>In what order are characters added?</h3>
+<p>The LCWO order: K M U R E S N A P T L W I . J Z = F O Y , V G 5 / Q 9 2 H 3 8 B ? 4 7 C 1 D 6 0 X, 41 characters in all.</p>
+
+<div class="cta"><h2 style="margin-top:0">Get the full version on iPhone</h2><p><strong>Ditline</strong> runs the same Koch course, every lesson free, in your pocket, with sound that plays in silent mode and over Bluetooth. It adds a tap-to-hear Morse chart, an on-screen straight key and iambic paddles that decode what you send, and a Listen tab that decodes Morse from the microphone. No ads, no account. Ditline Pro, a one-time purchase, adds saved phrases and sharing decoded text. For iPhone and iPad.</p><p><a class="btn" href="https://apps.apple.com/app/id6852920084?ct=web-ditline-tool">Get Ditline on the App Store</a></p></div>
+<p><a href="morse-code-translator.html">Free Morse code translator</a> · <a href="koch-method.html">The Koch method</a> · <a href="morse-code-chart.html">Morse code chart</a> · <a href="./">← Ditline</a></p>
+<footer>© 2026 Scott Zhu · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main>
+<script src="morse.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var KEY = 'ditline.web.koch', player = new Morse.Player(), lesson = '';
+  var st = { level: 2, wpm: 20, eff: 10, pitch: 700 };
+  try { var saved = JSON.parse(localStorage.getItem(KEY) || '{}'); Object.keys(st).forEach(function (k) { if (typeof saved[k] === 'number') st[k] = saved[k]; }); } catch (e) {}
+  st.level = Math.min(Math.max(Math.round(st.level), 2), Morse.KOCH.length);
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  function opts() { return { wpm: st.wpm, effectiveWPM: st.eff < st.wpm ? st.eff : null, pitch: st.pitch }; }
+  function render() {
+    var n = Morse.KOCH[st.level - 1];
+    $('lvl').textContent = st.level + ' of ' + Morse.KOCH.length;
+    $('newest').textContent = n + '  ' + Morse.TABLE[n];
+    $('hear').textContent = 'Hear ' + n;
+    $('set').textContent = 'Unlocked: ' + Morse.KOCH.slice(0, st.level).join(' ');
+    $('down').disabled = st.level <= 2; $('up').disabled = st.level >= Morse.KOCH.length;
+    ['wpm', 'eff', 'pitch'].forEach(function (k) { $(k).value = st[k]; $(k + 'v').textContent = st[k]; });
+  }
+  function playing(on) { $('stop').disabled = !on; $('start').disabled = on; $('replay').disabled = on || !lesson; }
+  player.onEnd = function () { playing(false); if (lesson) $('copy').focus(); };
+  function noAudio() { if (!(window.AudioContext || window.webkitAudioContext)) { $('result').innerHTML = '<p class="bad">This browser has no Web Audio, so the trainer can\'t play sound.</p>'; return true; } return false; }
+  $('hear').addEventListener('click', function () {
+    if (noAudio()) return;
+    var n = Morse.KOCH[st.level - 1];
+    var o = opts(); o.effectiveWPM = null;
+    player.play(n + ' ' + n + ' ' + n, o); playing(true);
+  });
+  $('start').addEventListener('click', function () {
+    if (noAudio()) return;
+    lesson = Morse.kochLesson(st.level);
+    $('copy').value = ''; $('copy').disabled = false; $('check').disabled = false; $('result').innerHTML = '';
+    player.play(lesson, opts()); playing(true); $('copy').focus();
+  });
+  $('replay').addEventListener('click', function () { if (lesson) { player.play(lesson, opts()); playing(true); $('copy').focus(); } });
+  $('stop').addEventListener('click', function () { player.stop(); });
+  function check() {
+    if (!lesson) return;
+    player.stop();
+    var acc = Morse.accuracy(lesson, $('copy').value), miss = Morse.missed(lesson, $('copy').value), pct = Math.round(acc * 100);
+    var up = acc >= Morse.PASS && st.level < Morse.KOCH.length;
+    var html = '<p class="score ' + (acc >= Morse.PASS ? 'ok' : 'bad') + '">' + pct + '% copied</p>';
+    html += '<p>Sent: <code>' + lesson + '</code></p>';
+    if (miss.length) html += '<p>Missed: <code>' + miss.join(' ') + '</code></p>';
+    if (up) { st.level++; html += '<p class="ok">New character unlocked: <strong>' + Morse.KOCH[st.level - 1] + '</strong>. Press Hear to learn it.</p>'; }
+    else if (acc >= Morse.PASS) html += '<p class="ok">You know all 41 characters. Keep practising to build speed.</p>';
+    else html += '<p>90% unlocks the next character. Press Start lesson to try again.</p>';
+    $('result').innerHTML = html;
+    lesson = ''; $('check').disabled = true; $('copy').disabled = true; playing(false);
+    save(); render();
+  }
+  $('check').addEventListener('click', check);
+  $('copy').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+  $('down').addEventListener('click', function () { if (st.level > 2) { st.level--; save(); render(); } });
+  $('up').addEventListener('click', function () { if (st.level < Morse.KOCH.length) { st.level++; save(); render(); } });
+  ['wpm', 'eff', 'pitch'].forEach(function (k) {
+    $(k).addEventListener('input', function () { st[k] = +$(k).value; $(k + 'v').textContent = st[k]; save(); });
+  });
+  $('reset').addEventListener('click', function () { if (confirm('Start over with K and M?')) { st = { level: 2, wpm: 20, eff: 10, pitch: 700 }; save(); render(); $('result').innerHTML = ''; } });
+  render();
+})();
+</script>
+</body></html>

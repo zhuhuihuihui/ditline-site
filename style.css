@@ -8,3 +8,17 @@ a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}p{mar
 nav{display:flex;gap:22px;margin-bottom:48px}nav a{font:13px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 footer{margin-top:72px;color:var(--muted);font-size:14px}
 nav{flex-wrap:wrap;row-gap:10px}h3{font-weight:700;font-size:18px;margin:26px 0 4px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px;color:#dcdce2}th,td{text-align:left;padding:6px 10px;border-bottom:1px solid rgba(255,255,255,.14);vertical-align:top}th{color:var(--muted);font-weight:600}code{font-family:ui-monospace,Menlo,monospace}ol{padding-left:22px;color:#dcdce2}.cta{margin:40px 0 0;padding:20px;border:1px solid rgba(255,255,255,.14);border-radius:18px}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:6px}
+.tool{margin:28px 0;padding:18px;border:1px solid rgba(255,255,255,.18);border-radius:18px;background:rgba(255,255,255,.04)}
+.tool label{display:block;font-weight:600;margin:14px 0 6px}.tool textarea,.tool input[type=text]{width:100%;font:17px/1.4 ui-monospace,Menlo,monospace;color:var(--ink);background:#0b1730;border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:12px}
+.tool textarea{min-height:96px;resize:vertical}.tool input[type=range]{width:100%;accent-color:var(--amber)}
+.tool .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.tool button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 18px;background:var(--amber);color:#121214;cursor:pointer;min-height:44px}
+.tool button.sec{background:transparent;color:var(--link);border:1px solid rgba(255,255,255,.3)}.tool button:disabled{opacity:.45;cursor:default}
+.tool .val{font-family:ui-monospace,Menlo,monospace;color:var(--amber)}.tool .hint{font-size:14px;color:var(--muted);margin:6px 0}
+.lamp{width:100%;height:84px;border-radius:14px;background:#141c2c;margin-top:14px;transition:none;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.lamp.on{background:#fff6d8;box-shadow:0 0 40px #ffe9a0;color:#121214}
+.lamp.full{position:fixed;inset:0;height:auto;border-radius:0;margin:0;z-index:10;font-size:18px}
+.check{display:flex;gap:8px;align-items:center;font-weight:400!important;margin:10px 0!important}.check input{width:22px;height:22px;accent-color:var(--amber)}
+.big{font:700 40px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.1em;color:var(--amber);margin:8px 0}
+.score{font-size:20px;font-weight:700}.ok{color:#7de3a1}.bad{color:#ffb0a0}

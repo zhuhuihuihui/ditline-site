@@ -1,0 +1,149 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morse Code Translator: Text to Morse with Sound</title>
+<meta name="description" content="Free Morse code translator: turn text into Morse and Morse into text, then play it as sound at your WPM with Farnsworth spacing, or as a blinking light.">
+<link rel="canonical" href="https://scottzhu.com/ditline-site/morse-code-translator.html">
+<meta name="apple-itunes-app" content="app-id=6852920084">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Morse Code Translator: Text to Morse with Sound">
+<meta property="og:description" content="Free Morse code translator: turn text into Morse and Morse into text, then play it as sound at your WPM with Farnsworth spacing, or as a blinking light.">
+<meta property="og:url" content="https://scottzhu.com/ditline-site/morse-code-translator.html"><meta property="og:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Morse Code Translator: Text to Morse with Sound">
+<meta name="twitter:description" content="Free Morse code translator: turn text into Morse and Morse into text, then play it as sound at your WPM with Farnsworth spacing, or as a blinking light."><meta name="twitter:image" content="https://scottzhu.com/ditline-site/shot.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Morse Code Translator",
+ "url": "https://scottzhu.com/ditline-site/morse-code-translator.html",
+ "description": "Free Morse code translator: turn text into Morse and Morse into text, then play it as sound at your WPM with Farnsworth spacing, or as a blinking light.",
+ "applicationCategory": "EducationalApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript. Sound uses the Web Audio API.",
+ "isAccessibleForFree": true,
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+ "author": {"@type": "Person", "name": "Scott Zhu", "url": "https://scottzhu.com/"}
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {"@type": "Question", "name": "How do I write a word break in Morse code?", "acceptedAnswer": {"@type": "Answer", "text": "Put a space between characters and a slash between words, for example .... .. / - .... . .-. . for HI THERE. Three or more spaces also count as a word break."}},
+  {"@type": "Question", "name": "Why does a character come out as a question mark?", "acceptedAnswer": {"@type": "Answer", "text": "The dots and dashes between two spaces don't match any character in the international Morse table. Usually two characters have run together or a dot or dash is missing."}},
+  {"@type": "Question", "name": "What WPM should I use?", "acceptedAnswer": {"@type": "Answer", "text": "To learn by ear, keep the character speed at 15 to 20 WPM and lower the overall (Farnsworth) speed instead. To just hear a word, 12 to 20 WPM is comfortable."}},
+  {"@type": "Question", "name": "How do I send a prosign like AR or SK?", "acceptedAnswer": {"@type": "Answer", "text": "Type it in angle brackets, like <AR>, <SK>, <BT>, <KN> or <SOS>. It is sent as one character with no gap between its letters."}},
+  {"@type": "Question", "name": "Does this page send my text anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Translation and sound happen in your browser. Nothing you type is sent or stored."}}
+ ]
+}
+</script>
+</head><body><main>
+<nav><a href="./">Ditline</a><a href="morse-code-translator.html">Translator</a><a href="morse-code-trainer.html">Trainer</a><a href="morse-code-chart.html">Morse chart</a><a href="koch-method.html">Koch method</a><a href="support">Support</a></nav>
+<p class="k">Free tool · works in your browser</p>
+<h1>Morse code translator</h1>
+<p>Type text to get Morse code, or paste Morse to get text. Then play it as sound or watch it blink.</p>
+
+<section class="tool" aria-label="Morse code translator">
+<label for="text">Text</label>
+<textarea id="text" spellcheck="false" autocapitalize="characters" autocomplete="off">SOS</textarea>
+<div class="row"><button type="button" id="play">Play</button><button type="button" class="sec" id="stop" disabled>Stop</button><button type="button" class="sec" id="copy">Copy Morse</button><button type="button" class="sec" id="swap" title="Clear both boxes">Clear</button></div>
+<label for="morse">Morse code <span class="hint">(. and -, space between characters, / between words)</span></label>
+<textarea id="morse" spellcheck="false" autocomplete="off" aria-describedby="mhint"></textarea>
+<p class="hint" id="mhint">Edit either box; the other updates as you type. Unknown codes show as ?.</p>
+
+<label for="wpm">Character speed: <span class="val" id="wpmv">20</span> WPM</label>
+<input type="range" id="wpm" min="5" max="40" step="1" value="20">
+<label for="eff">Overall speed (Farnsworth): <span class="val" id="effv">20</span> WPM</label>
+<input type="range" id="eff" min="5" max="40" step="1" value="20" aria-describedby="effhint">
+<p class="hint" id="effhint">Lower than the character speed adds space between characters and words.</p>
+<label for="pitch">Tone pitch: <span class="val" id="pitchv">700</span> Hz</label>
+<input type="range" id="pitch" min="400" max="1000" step="10" value="700">
+<label class="check"><input type="checkbox" id="sound" checked> Sound</label>
+<label class="check"><input type="checkbox" id="light" checked> Blinking light</label>
+<div class="lamp" id="lamp" role="img" aria-label="Morse light, off">Light</div>
+<div class="row"><button type="button" class="sec" id="full">Full-screen light</button></div>
+<p class="hint">Full-screen light flashes the whole screen; tap it or press Esc to exit. Avoid it if flashing light affects you. On iPhone, turn the volume up; the silent switch can mute web audio.</p>
+<p class="hint" id="dur" aria-live="polite"></p>
+</section>
+
+<h2>How to use the translator</h2>
+<p>Type or paste text in the top box. The Morse code appears below as you type: a dot is <code>.</code>, a dash is <code>-</code>, characters are separated by a space and words by <code>/</code>. Characters that have no Morse code, like emoji or accented letters, are skipped. To go the other way, type or paste Morse in the bottom box and the text appears above. The decoder also accepts <code>·</code> and <code>−</code>, and three or more spaces as a word break.</p>
+<p>Press Play to hear it. Untick Sound to watch the light only, or untick Blinking light to just listen. Full-screen light turns the whole screen into the lamp, which you can point at someone across a room, like a signal lamp.</p>
+<h2>What the numbers mean</h2>
+<p><strong>Character speed</strong> is how fast each character is sent, in words per minute (WPM). Speed is measured with the word PARIS, which is 50 time units long. At 20 WPM one unit, the length of a dot, is 1200 ÷ 20 = 60 ms. A dash is 3 units, the gap inside a character is 1, between characters 3 and between words 7.</p>
+<p><strong>Overall speed</strong> uses Farnsworth spacing. Characters still play at the character speed, but the gaps between characters and words are stretched (ARRL formula) so the average works out to the overall speed. This is how most people learn: you hear the real sound of each character with time to think between them. Set both sliders to the same value for standard timing.</p>
+<p><strong>Pitch</strong> is the tone frequency. Many operators like 550 to 700 Hz. The length shown under the lamp is how long the message takes at your settings.</p>
+<p>The character set is the international Morse table (ITU-R M.1677-1): A to Z, 0 to 9 and 18 punctuation marks, the same as the <a href="morse-code-chart.html">Morse code chart</a>. Prosigns go in angle brackets, like <code>&lt;AR&gt;</code> or <code>&lt;SK&gt;</code>.</p>
+
+<h2>FAQ</h2>
+<h3>How do I write a word break in Morse code?</h3>
+<p>Put a space between characters and a slash between words, for example <code>.... .. / - .... . .-. .</code> for HI THERE. Three or more spaces also count as a word break.</p>
+<h3>Why does a character come out as a question mark?</h3>
+<p>The dots and dashes between two spaces don't match any character in the international Morse table. Usually two characters have run together or a dot or dash is missing.</p>
+<h3>What WPM should I use?</h3>
+<p>To learn by ear, keep the character speed at 15 to 20 WPM and lower the overall (Farnsworth) speed instead. To just hear a word, 12 to 20 WPM is comfortable.</p>
+<h3>How do I send a prosign like AR or SK?</h3>
+<p>Type it in angle brackets, like &lt;AR&gt;, &lt;SK&gt;, &lt;BT&gt;, &lt;KN&gt; or &lt;SOS&gt;. It is sent as one character with no gap between its letters.</p>
+<h3>Does this page send my text anywhere?</h3>
+<p>No. Translation and sound happen in your browser. Nothing you type is sent or stored.</p>
+
+<div class="cta"><h2 style="margin-top:0">Get the full version on iPhone</h2><p><strong>Ditline</strong> does what this page does, plus what a browser can't do well: it decodes Morse it hears through the microphone, lets you key with an on-screen straight key or iambic paddles (mode A or B) and decodes what you send, and teaches all 41 characters with Koch lessons, every lesson free. Its sound plays in silent mode and over Bluetooth. No ads, no account. Ditline Pro, a one-time purchase, adds saved phrases and sharing decoded text. For iPhone and iPad.</p><p><a class="btn" href="https://apps.apple.com/app/id6852920084?ct=web-ditline-tool">Get Ditline on the App Store</a></p></div>
+<p><a href="morse-code-trainer.html">Free Koch Morse trainer</a> · <a href="morse-code-chart.html">Morse code chart</a> · <a href="koch-method.html">The Koch method</a> · <a href="./">← Ditline</a></p>
+<footer>© 2026 Scott Zhu · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main>
+<script src="morse.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var text = $('text'), morse = $('morse'), lamp = $('lamp'), player = new Morse.Player();
+  function syncFromText() { morse.value = Morse.encode(text.value); updateDur(); }
+  function syncFromMorse() { text.value = Morse.decode(morse.value); updateDur(); }
+  function opts() {
+    var w = +$('wpm').value, e = +$('eff').value;
+    return { wpm: w, effectiveWPM: e < w ? e : null, pitch: +$('pitch').value, sound: $('sound').checked };
+  }
+  function updateDur() {
+    var o = opts(), tl = Morse.timeline(Morse.elements(text.value), o.wpm, o.effectiveWPM);
+    var s = tl.reduce(function (a, x) { return a + x.seconds; }, 0);
+    $('dur').textContent = tl.length ? 'Length at these settings: ' + s.toFixed(1) + ' s' : '';
+  }
+  text.addEventListener('input', syncFromText);
+  morse.addEventListener('input', syncFromMorse);
+  [['wpm', 'wpmv'], ['eff', 'effv'], ['pitch', 'pitchv']].forEach(function (p) {
+    $(p[0]).addEventListener('input', function () { $(p[1]).textContent = $(p[0]).value; updateDur(); });
+  });
+  player.onMark = function (on) {
+    if (!$('light').checked) on = false;
+    lamp.classList.toggle('on', on);
+    lamp.setAttribute('aria-label', on ? 'Morse light, on' : 'Morse light, off');
+  };
+  player.onEnd = function () { $('play').disabled = false; $('stop').disabled = true; };
+  $('play').addEventListener('click', function () {
+    var o = opts();
+    if (!o.sound && !$('light').checked) { $('dur').textContent = 'Turn on Sound or Blinking light to play.'; return; }
+    if (o.sound && !(window.AudioContext || window.webkitAudioContext)) { $('dur').textContent = 'This browser has no Web Audio; showing the light only.'; o.sound = false; }
+    if (!player.play(text.value, o)) { $('dur').textContent = 'Nothing to play: type some text first.'; return; }
+    $('play').disabled = true; $('stop').disabled = false; $('stop').focus();
+  });
+  $('stop').addEventListener('click', function () { player.stop(); $('play').focus(); });
+  $('copy').addEventListener('click', function () {
+    var b = $('copy');
+    function done(ok) { b.textContent = ok ? 'Copied' : 'Select and copy'; setTimeout(function () { b.textContent = 'Copy Morse'; }, 1500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(morse.value).then(function () { done(true); }, function () { morse.select(); done(false); });
+    else { morse.select(); done(document.execCommand && document.execCommand('copy')); }
+  });
+  $('swap').addEventListener('click', function () { player.stop(); text.value = ''; morse.value = ''; updateDur(); text.focus(); });
+  function exitFull() { lamp.classList.remove('full'); lamp.removeAttribute('tabindex'); $('full').focus(); }
+  $('full').addEventListener('click', function () {
+    lamp.classList.add('full'); lamp.setAttribute('tabindex', '0'); lamp.focus();
+    if (!player.playing) $('play').click();
+  });
+  lamp.addEventListener('click', function () { if (lamp.classList.contains('full')) exitFull(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lamp.classList.contains('full')) exitFull(); });
+  var q = new URLSearchParams(location.search).get('text');
+  if (q) text.value = q.slice(0, 500);
+  syncFromText();
+})();
+</script>
+</body></html>
