@@ -41,10 +41,10 @@
 </section>
 
 <h2>如何使用訓練器</h2>
-<ol><li>按“聽”來學習新字元的聲音。不要去查碼表，記住它的節奏。</li>
-<li>按“開始課程”。你會聽到 25 個隨機字元，每五個一組，取自你已解鎖的字元。最新的字元出現頻率是其他字元的兩倍。</li>
+<ol><li>按「聽」來學習新字元的聲音。不要去查碼表，記住它的節奏。</li>
+<li>按「開始課程」。你會聽到 25 個隨機字元，每五個一組，取自你已解鎖的字元。最新的字元出現頻率是其他字元的兩倍。</li>
 <li>聽到一個字元就輸入一個。漏掉了就跳過繼續，不要停下來想。空格無所謂。</li>
-<li>按“檢查”。達到 90% 或更高就解鎖下一個字元；沒達到就在同一級別再練一課。</li></ol>
+<li>按「檢查」。達到 90% 或更高就解鎖下一個字元；沒達到就在同一級別再練一課。</li></ol>
 <p>每天十到二十分鐘，比每週一次長時間練習效果更好。卡在某些字元上很正常，堅持練這一課直到透過。</p>
 <h2>數字的含義</h2>
 <p><strong>字元</strong>是 41 個字元中你已解鎖的數量，順序為 LCWO 的 Koch 順序：K M U R E S N A P T L W I . J Z = F O Y , V G 5 / Q 9 2 H 3 8 B ? 4 7 C 1 D 6 0 X。<strong>得分</strong>是 1 減去傳送內容與你輸入內容之間的編輯距離再除以傳送的 25 個字元：每個漏掉、錯誤或多出的字元扣 4%。訓練器會列出你漏抄的字元，讓你知道該注意哪些聲音。</p>
@@ -110,9 +110,9 @@
     var html = '<p class="score ' + (acc >= Morse.PASS ? 'ok' : 'bad') + '">' + pct + '% 抄收正確</p>';
     html += '<p>傳送：<code>' + lesson + '</code></p>';
     if (miss.length) html += '<p>漏抄：<code>' + miss.join(' ') + '</code></p>';
-    if (up) { st.level++; html += '<p class="ok">解鎖新字元：<strong>' + Morse.KOCH[st.level - 1] + '</strong>。按“聽”來學習它。</p>'; }
+    if (up) { st.level++; html += '<p class="ok">解鎖新字元：<strong>' + Morse.KOCH[st.level - 1] + '</strong>。按「聽」來學習它。</p>'; }
     else if (acc >= Morse.PASS) html += '<p class="ok">你已掌握全部 41 個字元。繼續練習來提高速度。</p>';
-    else html += '<p>達到 90% 即可解鎖下一個字元。按“開始課程”再試一次。</p>';
+    else html += '<p>達到 90% 即可解鎖下一個字元。按「開始課程」再試一次。</p>';
     $('result').innerHTML = html;
     lesson = ''; $('check').disabled = true; $('copy').disabled = true; playing(false);
     save(); render();

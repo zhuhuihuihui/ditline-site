@@ -42,7 +42,7 @@
 
 <h2>如何使用翻譯器</h2>
 <p>在上方輸入框輸入或貼上文字，摩斯密碼會隨著輸入出現在下方：點是 <code>.</code>，劃是 <code>-</code>，字元之間用空格分隔，單詞之間用 <code>/</code>。沒有摩斯密碼的字元，比如表情符號或帶重音的字母，會被跳過。反過來，在下方輸入框輸入或貼上摩斯，文字就會出現在上方。解碼器也接受 <code>·</code> 和 <code>−</code>，三個或更多空格算作單詞間隔。</p>
-<p>按“播放”就能聽到。取消勾選“聲音”只看燈光，取消勾選“閃爍燈光”只聽聲音。全屏燈光把整個螢幕變成一盞燈，可以像訊號燈一樣對著房間另一頭的人。</p>
+<p>按「播放」就能聽到。取消勾選「聲音」只看燈光，取消勾選「閃爍燈光」只聽聲音。全屏燈光把整個螢幕變成一盞燈，可以像訊號燈一樣對著房間另一頭的人。</p>
 <h2>數字的含義</h2>
 <p><strong>字元速度</strong>是每個字元傳送的快慢，單位是每分鐘單詞數（WPM）。速度用單詞 PARIS 來衡量，它長 50 個時間單位。20 WPM 時，一個單位（一個點的長度）是 1200 ÷ 20 = 60 毫秒。劃是 3 個單位，字元內部的間隔是 1，字元之間是 3，單詞之間是 7。</p>
 <p><strong>整體速度</strong>使用 Farnsworth 間隔。字元仍按字元速度播放，但字元和單詞之間的間隔會被拉長（ARRL 公式），使平均速度等於整體速度。大多數人都是這樣學的：你聽到每個字元真實的聲音，字元之間又有時間思考。兩個滑塊設成相同數值就是標準節奏。</p>
@@ -94,7 +94,7 @@
   player.onEnd = function () { $('play').disabled = false; $('stop').disabled = true; };
   $('play').addEventListener('click', function () {
     var o = opts();
-    if (!o.sound && !$('light').checked) { $('dur').textContent = '請開啟“聲音”或“閃爍燈光”再播放。'; return; }
+    if (!o.sound && !$('light').checked) { $('dur').textContent = '請開啟「聲音」或「閃爍燈光」再播放。'; return; }
     if (o.sound && !(window.AudioContext || window.webkitAudioContext)) { $('dur').textContent = '此瀏覽器不支援 Web Audio，只顯示燈光。'; o.sound = false; }
     if (!player.play(text.value, o)) { $('dur').textContent = '沒有可播放的內容：請先輸入文字。'; return; }
     $('play').disabled = true; $('stop').disabled = false; $('stop').focus();
